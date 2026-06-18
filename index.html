@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background: linear-gradient(-45deg, #0f172a, #1e3a8a, #2563eb, #06b6d4);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color:white;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.profile-card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    max-width:700px;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.role{
+    color:#4e83c7;
+    font-size:1.4rem;
+    margin-bottom:15px;
+}
+
+.btn-custom{
+    background:#baf091;
+    color:rgb(18, 22, 22);
+    font-weight:bold;
+    border:none;
+    padding:10px 25px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn-custom:hover{
+    transform:scale(1.05);
+    background:white;
+}
+
+.section{
+    padding:80px 20px;
+}
+
+.skill-box{
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:10px;
+    margin:10px;
+    text-align:center;
+    font-weight:bold;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at 20% 30%,#3b82f6 0%,transparent 30%),
+    radial-gradient(circle at 80% 20%,#06b6d4 0%,transparent 30%),
+    radial-gradient(circle at 50% 80%,#8b5cf6 0%,transparent 30%);
+    filter:blur(120px);
+    z-index:-1;
+}
+
+/* Navbar */
+.navbar{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.navbar-brand{
+    font-size:1.8rem;
+    font-weight:700;
+    color:rgb(247, 245, 245) !important;
+}
+
+/* Hero Section */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:800;
+    line-height:1.2;
+}
+
+.gradient-text{
+    background:linear-gradient(90deg,#38bdf8,#818cf8,#ec4899);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    color:#45a2ee;
+    font-size:1.1rem;
+    margin:20px 0;
+}
+
+.btn-main{
+    background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+    border:none;
+    color:white;
+    padding:14px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btn-main:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(59,130,246,.4);
+}
+
+/* Profile Image */
+.profile-img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid rgba(255,255,255,.2);
+    box-shadow:0 0 50px rgba(59,130,246,.5);
+}
+
+/* Section */
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    font-weight:700;
+    margin-bottom:60px;
+}
+
+/* Glass Card */
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    transition:.4s;
+}
+
+.glass:hover{
+    transform:translateY(-10px);
+}
+
+/* Skills */
+.skill{
+    margin-bottom:25px;
+}
+
+.skill-name{
+    margin-bottom:8px;
+}
+
+.progress{
+    height:10px;
+    background:#1e293b;
+    border-radius:30px;
+}
+
+.progress-bar{
+    background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+}
+
+/* Project Cards */
+.project-card{
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.project-card img{
+    width:100%;
+    transition:.5s;
+}
+
+.project-card:hover img{
+    transform:scale(1.1);
+}
+
+.project-content{
+    padding:20px;
+}
+
+/* Contact */
+.contact-box{
+    text-align:center;
+    padding:40px;
+}
+
+.contact-box i{
+    font-size:2rem;
+    margin-bottom:15px;
+    color:#a9f9c2;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    color:#94a3b8;
+} 
+body{
+    font-family:'Poppins',sans-serif;
+    background:#020617;
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    background:
+    radial-gradient(circle at 15% 25%, rgba(59,130,246,.4), transparent 30%),
+    radial-gradient(circle at 85% 20%, rgba(139,92,246,.4), transparent 30%),
+    radial-gradient(circle at 50% 80%, rgba(6,182,212,.4), transparent 30%);
+    filter:blur(100px);
+    z-index:-2;
+}
+.profile-card{
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:30px;
+    padding:50px;
+    box-shadow:
+    0 8px 32px rgba(0,0,0,.4),
+    0 0 40px rgba(59,130,246,.2);
+}
+.profile-img{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid rgba(255,255,255,.2);
+    box-shadow:
+    0 0 20px #3b82f6,
+    0 0 40px #3b82f6,
+    0 0 60px #8b5cf6;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+h1{
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.gradient-text{
+    background:linear-gradient(
+    90deg,
+    #38bdf8,
+    #8b5cf6,
+    #ec4899);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+.skill-box{
+    background:rgba(77, 69, 69, 0.05);
+    border:1px solid rgba(255,255,255,.1);
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    font-weight:600;
+    transition:.4s;
+    margin-bottom:20px;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+    box-shadow:
+    0 10px 25px rgba(59,130,246,.3);
+}
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#020617;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(
+    #3b82f6,
+    #8b5cf6);
+    border-radius:10px;
+}
+.project-card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:25px;
+    padding:30px;
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:
+    0 15px 40px rgba(139,92,246,.3);
+}
+.social-icons a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:55px;
+    height:55px;
+    margin:10px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.08);
+    color:rgb(243, 73, 200);
+    font-size:24px;
+    text-decoration:none;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-8px) scale(1.1);
+    box-shadow:0 0 25px rgba(59,130,246,.7);
+    color:#72e3f7;
+}
+*{
+    font-family:'Outfit',sans-serif;
+}
+h1{
+    font-size:4.5rem;
+    font-weight:800;
+    letter-spacing:-2px;
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+.role{
+    font-size:1.3rem;
+    font-weight:600;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    color:#bf88f6;
+}
+
+.hero-description{
+    font-size:1.15rem;
+    line-height:1.9;
+    color:#dbeafe;
+    max-width:650px;
+    margin:auto;
+    font-weight:300;
+}
+.gradient-text{
+    background:linear-gradient(
+    90deg,
+    #38bdf8,
+    #8b5cf6,
+    #ec4899);
+    
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 20px rgba(56,189,248,.3),
+    0 0 40px rgba(139,92,246,.3);
+}
+h2{
+    font-size:3rem;
+    font-weight:700;
+    letter-spacing:-1px;
+}
+
+.section-title{
+    background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+/* Main Heading */
+h1{
+    color:#f8fafc;
+}
+
+/* Web Developer Text */
+.role{
+    color:#627ff3;
+}
+
+/* Description Text */
+.hero-description,
+.hero p,
+.section p{
+    color:#cbd5e1;
+}
+
+/* Section Titles */
+h2{
+    color:#aeb2f4;
+}
+
+/* Skill Text */
+.skill-box{
+    color:#e2e8f0;
+}
+
+/* Contact Text */
+.contact-box,
+.contact-box p{
+    color:#cbd5e1;
+}
+.gradient-text{
+    background:linear-gradient(
+        90deg,
+        #67e8f9,
+        #60a5fa,
+        #a78bfa,
+        #f472b6
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+/* Global Text Color */
+body,
+p,
+span,
+div,
+li,
+a,
+.card-body,
+.project-card,
+.skill-box{
+    color:#67e8f9;
+}
+.project-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 10px;
+    transition: all 0.4s ease;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.project-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.15),
+        transparent
+    );
+    transition: 0.8s;
+}
+
+.project-card:hover::before{
+    left: 100%;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border-color: rgba(0,255,255,0.4);
+}
+
+.project-card h4{
+    color: #00f5ff;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.project-card p{
+    color: #d1d5db;
+    font-size: 15px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="profile-card">
+        <img src="./WhatsApp Image 2026-06-17 at 09.17.34.jpeg" alt="Profile" class="profile-img">
+
+        <h1 class="gradient-text">Haris Mohaideen</h1>
+        <p class="role">Web Developer</p>
+
+        <p>
+            Passionate Web Developer with expertise in HTML, CSS,
+            JavaScript, Bootstrap, PHP, and MySQL. I create modern,
+            responsive, and user-friendly web applications.
+        </p>
+
+        <a href="#about" class="btn btn-custom mt-3">Explore Portfolio</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="text-center mb-4">About Me</h2>
+        <p class="text-center">
+            I am a dedicated web developer who enjoys creating beautiful,
+            responsive websites and web applications. I love learning new
+            technologies and solving real-world problems through coding.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="text-center mb-5">Skills</h2>
+
+        <div class="row">
+            <div class="col-md-3">
+                <div class="skill-box">HTML5</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">CSS3</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">JavaScript</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">Bootstrap</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">PHP</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">MySQL</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">GitHub</div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-box">Responsive Design</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section"></section>
+    <div class="container">
+        <h2 class="text-center mb-5">Projects</h2>
+
+        <div class="project-card mb-4">
+            <div class="card-body">
+                <h4>Student Attendance Portal</h4>
+                <p>
+                    Developed an attendance management system using
+                    HTML, CSS, JavaScript, PHP, and MySQL.
+                </p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="card-body">
+                <h4>Hostel Management System</h4>
+                <p>
+                    Developed a hostel management portal with student
+                    records, attendance, and mess bill generation.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section text-center">
+    <div class="container">
+        <h2>Contact</h2>
+        <p>Email: harismohaideen684@gmail.com</p>
+        <p>Phone: +91 86673 92823</p>
+        <p>Tamil Nadu, India</p>
+    </div>
+</section>
+<center>
+<a href="resume.pdf"
+class="btn btn-main mt-3"
+download>
+Download Resume
+</a>
+<div class="mt-4"></div>
+
+    <a href="https://github.com/harismohaideen"
+       class="btn btn-outline-light m-2">
+       <i class="bi bi-github"></i> GitHub
+    </a>
+
+    <a href="https://linkedin.com/in/haris-mohaideen-613996403"
+       class="btn btn-outline-light m-2">
+       <i class="bi bi-linkedin"></i> LinkedIn
+    </a>
+
+    <a href="https://www.instagram.com/_haxis_"
+       class="btn btn-outline-light m-2">
+       <i class="bi bi-instagram"></i> Instagram
+    </a>
+
+</div>
+<div class="social-icons mt-4"></div>
+
+    <a href="https://github.com/harismohaideen">
+        <i class="bi bi-github"></i>
+    </a>
+
+    <a href="https://linkedin.com/in/haris-mohaideen-613996403">
+        <i class="bi bi-linkedin"></i>
+    </a>
+
+    <a href="https://www.instagram.com/_haxis_">
+        <i class="bi bi-instagram"></i>
+    </a>
+
+</div></center>
+
+</body>
+</html>
